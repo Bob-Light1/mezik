@@ -1,0 +1,401 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["fullTextSearch"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Enums ────────────────────────────────────────────────────────────────────
+
+enum Role {
+  LISTENER
+  ADMIN
+}
+
+enum DonationStatus {
+  PENDING
+  COMPLETED
+  FAILED
+  REFUNDED
+}
+
+enum TranslationStatus {
+  PENDING
+  PROCESSING
+  DONE
+  FAILED
+}
+
+// ─── Core Entities ────────────────────────────────────────────────────────────
+
+model User {
+  id           String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email        String  @unique
+  username     String  @unique
+  passwordHash String?
+  displayName  String?
+  avatarUrl    String?
+  role         Role    @default(LISTENER)
+  locale       String  @default("en")
+  isEmailVerified Boolean @default(false)
+  isBanned     Boolean @default(false)
+
+  // 2FA
+  twoFASecret          String?
+  isTwoFAEnabled       Boolean @default(false)
+  isTwoFAAuthenticated Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  artist        Artist?
+  playlists     Playlist[]
+  donationsSent Donation[] @relation("DonationSender")
+  sessions      Session[]
+  likes         Like[]
+  shares        Share[]
+  auditLogs     AuditLog[]
+
+  @@index([email])
+  @@index([username])
+  @@map("users")
+}
+
+model Artist {
+  id        String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId    String  @unique @db.Uuid
+  stageName String
+  bio       String?
+  avatarKey String?
+  verified  Boolean @default(false)
+
+  // tsvector populated by DB trigger for FTS over stageName + bio
+  searchVec Unsupported("tsvector")?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  songs      Song[]
+  albums     Album[]
+  events     Event[]
+  donations  Donation[] @relation("DonationArtist")
+
+  @@index([userId])
+  @@map("artists")
+}
+
+model Album {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  title       String
+  artistId    String    @db.Uuid
+  coverKey    String?
+  releaseYear Int?
+
+  // tsvector populated by DB trigger
+  searchVec Unsupported("tsvector")?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  artist Artist @relation(fields: [artistId], references: [id], onDelete: Restrict)
+  songs  Song[]
+
+  @@map("albums")
+}
+
+model Genre {
+  id          String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name        String  @unique
+  slug        String  @unique
+  description String?
+  coverUrl    String?
+
+  createdAt DateTime @default(now())
+
+  songs Song[]
+
+  @@map("genres")
+}
+
+model Theme {
+  id    String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name  String  @unique
+  slug  String  @unique
+  emoji String?
+
+  createdAt DateTime @default(now())
+
+  songs SongTheme[]
+
+  @@map("themes")
+}
+
+model Song {
+  id        String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  title     String
+  artistId  String  @db.Uuid
+  albumId   String? @db.Uuid
+  genreId   String  @db.Uuid
+
+  // R2 object keys — presigned URLs are generated on demand
+  audioKey   String?
+  coverKey   String?
+  hlsKey     String?
+  previewKey String?
+
+  duration      Int?
+  bpm           Int?
+  releaseDate   DateTime?
+  playCount     Int  @default(0)
+  likeCount     Int  @default(0)
+  downloadCount Int  @default(0)
+  waveform      Json?
+
+  // tsvector populated by DB trigger for FTS over title + artist name
+  searchVec Unsupported("tsvector")?
+
+  isPublished Boolean   @default(false)
+  publishedAt DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  artist        Artist         @relation(fields: [artistId], references: [id], onDelete: Restrict)
+  album         Album?         @relation(fields: [albumId], references: [id], onDelete: SetNull)
+  genre         Genre          @relation(fields: [genreId], references: [id], onDelete: Restrict)
+  lyrics        Lyrics[]
+  themes        SongTheme[]
+  likes         Like[]
+  shares        Share[]
+  playlistSongs PlaylistSong[]
+  eventSongs    EventSong[]
+
+  @@index([createdAt(sort: Desc)], name: "idx_songs_created_at")
+  @@index([likeCount(sort: Desc)], name: "idx_songs_like_count")
+  @@index([playCount(sort: Desc)], name: "idx_songs_play_count")
+  @@index([genreId], name: "idx_songs_genre_id")
+  @@map("songs")
+}
+
+model SongTheme {
+  songId  String @db.Uuid
+  themeId String @db.Uuid
+
+  song  Song  @relation(fields: [songId], references: [id], onDelete: Cascade)
+  theme Theme @relation(fields: [themeId], references: [id], onDelete: Cascade)
+
+  @@id([songId, themeId])
+  @@index([themeId], name: "idx_song_themes_theme_id")
+  @@map("song_themes")
+}
+
+// ─── Lyrics & Translation ─────────────────────────────────────────────────────
+
+model Lyrics {
+  id               String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  songId           String  @db.Uuid
+  contentRaw       String
+  lang             String
+  // LRC-compatible synced timestamps: [{ time: number, text: string }]
+  syncedTimestamps Json?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  song         Song                @relation(fields: [songId], references: [id], onDelete: Cascade)
+  translations LyricsTranslation[]
+
+  @@unique([songId, lang])
+  @@index([songId, lang], name: "idx_lyrics_song_lang")
+  @@map("lyrics")
+}
+
+model LyricsTranslation {
+  id                String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  lyricsId          String            @db.Uuid
+  targetLang        String
+  translatedContent String?
+  status            TranslationStatus @default(PENDING)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  lyrics Lyrics @relation(fields: [lyricsId], references: [id], onDelete: Cascade)
+
+  @@unique([lyricsId, targetLang])
+  @@map("lyrics_translations")
+}
+
+// ─── Playlists ────────────────────────────────────────────────────────────────
+
+model Playlist {
+  id       String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId   String  @db.Uuid
+  name     String
+  isPublic Boolean @default(false)
+  coverKey String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user  User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  songs PlaylistSong[]
+
+  @@map("playlists")
+}
+
+model PlaylistSong {
+  id         String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  playlistId String @db.Uuid
+  songId     String @db.Uuid
+  position   Int
+
+  addedAt DateTime @default(now())
+
+  playlist Playlist @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+  song     Song     @relation(fields: [songId], references: [id], onDelete: Cascade)
+
+  @@unique([playlistId, songId])
+  @@index([playlistId, position], name: "idx_ps_playlist_pos")
+  @@map("playlist_songs")
+}
+
+// ─── Live Events (Scheduled Listening Sessions) ───────────────────────────────
+
+model Event {
+  id          String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  artistId    String   @db.Uuid
+  title       String
+  description String?
+  scheduledAt DateTime
+  isPublic    Boolean  @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  artist Artist      @relation(fields: [artistId], references: [id], onDelete: Restrict)
+  songs  EventSong[]
+
+  @@map("events")
+}
+
+model EventSong {
+  id       String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  eventId  String @db.Uuid
+  songId   String @db.Uuid
+  position Int
+
+  event Event @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  song  Song  @relation(fields: [songId], references: [id], onDelete: Cascade)
+
+  @@unique([eventId, songId])
+  @@index([eventId, position], name: "idx_es_event_pos")
+  @@map("event_songs")
+}
+
+// ─── Payments / Donations ─────────────────────────────────────────────────────
+
+model Donation {
+  id                    String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  senderId              String         @db.Uuid
+  artistId              String         @db.Uuid
+  amount                Int            // amount in cents
+  currency              String         @default("usd")
+  message               String?
+  stripePaymentIntentId String?        @unique
+  status                DonationStatus @default(PENDING)
+
+  createdAt DateTime @default(now())
+
+  artist     Artist @relation("DonationArtist", fields: [artistId], references: [id], onDelete: Restrict)
+  senderUser User   @relation("DonationSender", fields: [senderId], references: [id], onDelete: Restrict)
+
+  @@index([artistId], name: "idx_donations_artist")
+  @@index([senderId], name: "idx_donations_sender")
+  @@map("donations")
+}
+
+// ─── Social Features ──────────────────────────────────────────────────────────
+
+model Like {
+  id        String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId    String   @db.Uuid
+  songId    String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  song Song @relation(fields: [songId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, songId], name: "idx_likes_song_user")
+  @@map("likes")
+}
+
+model Share {
+  id        String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId    String   @db.Uuid
+  songId    String   @db.Uuid
+  platform  String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  song Song @relation(fields: [songId], references: [id], onDelete: Cascade)
+
+  @@map("shares")
+}
+
+// ─── Auth / Sessions ──────────────────────────────────────────────────────────
+
+model Session {
+  id               String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId           String   @db.Uuid
+  // Stored as bcrypt hash — raw token returned to client only at creation time
+  refreshTokenHash String
+  expiresAt        DateTime
+  ip               String?
+  userAgent        String?
+
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt], name: "idx_sessions_user_expires")
+  @@map("sessions")
+}
+
+// ─── CMS ──────────────────────────────────────────────────────────────────────
+
+model Announcement {
+  id          String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  title       String
+  body        String
+  isPublished Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("announcements")
+}
+
+// ─── Audit ────────────────────────────────────────────────────────────────────
+
+model AuditLog {
+  id        String  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId    String? @db.Uuid
+  action    String
+  entity    String?
+  entityId  String?
+  metadata  Json?
+  ip        String?
+  userAgent String?
+
+  createdAt DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([userId], name: "idx_audit_logs_user")
+  @@map("audit_logs")
+}

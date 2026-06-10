@@ -1,0 +1,220 @@
+{
+  "common": {
+    "appName": "mezik",
+    "loading": "Laden…",
+    "error": "Er ging iets mis.",
+    "empty": "Hier is nog niets."
+  },
+  "charts": {
+    "new": {
+      "title": "Nieuw",
+      "subtitle": "De nieuwste releases, vers van de pers."
+    },
+    "best": {
+      "title": "Beste",
+      "subtitle": "De meest geliefde nummers aller tijden."
+    },
+    "empty": "Nog geen nummers om te tonen."
+  },
+  "themes": {
+    "title": "Thema's",
+    "subtitle": "Blader op sfeer en moment.",
+    "empty": "Nog geen thema's beschikbaar.",
+    "emptySongs": "Nog geen nummers in dit thema.",
+    "backToThemes": "Alle thema's"
+  },
+  "search": {
+    "title": "Zoeken",
+    "placeholder": "Nummers, artiesten, albums…",
+    "prompt": "Begin te typen om de catalogus te doorzoeken.",
+    "songs": "Nummers",
+    "artists": "Artiesten",
+    "albums": "Albums",
+    "themes": "Thema's",
+    "noResults": "Geen resultaten gevonden."
+  },
+  "playlists": {
+    "title": "Afspeellijsten",
+    "signInPrompt": "Meld je aan om je afspeellijsten te maken en te beheren.",
+    "signIn": "Aanmelden",
+    "namePlaceholder": "Naam van nieuwe afspeellijst",
+    "create": "Aanmaken",
+    "empty": "Je hebt nog geen afspeellijsten.",
+    "songCount": "{count, plural, =0 {Geen nummers} one {# nummer} other {# nummers}}",
+    "delete": "Afspeellijst verwijderen",
+    "backToPlaylists": "Alle afspeellijsten",
+    "emptySongs": "Deze afspeellijst is leeg."
+  },
+  "events": {
+    "title": "Evenementen",
+    "subtitle": "Aankomende live luistersessies.",
+    "empty": "Geen aankomende evenementen."
+  },
+  "home": {
+    "tagline": "Muziek, in de hoogste kwaliteit.",
+    "subtitle": "Een premium streamingervaring voor de meest veeleisende luisteraars.",
+    "cta": "Begin met luisteren"
+  },
+  "nav": {
+    "new": "Nieuw",
+    "best": "Beste",
+    "themes": "Thema's",
+    "search": "Zoeken",
+    "playlists": "Afspeellijsten",
+    "events": "Evenementen",
+    "login": "Aanmelden",
+    "logout": "Afmelden",
+    "artists": "Artiesten",
+    "account": "Account",
+    "settings": "Instellingen",
+    "admin": "Beheer",
+    "menu": "Menu",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten"
+  },
+  "player": {
+    "nowPlaying": "Speelt nu",
+    "playing": "Speelt af",
+    "paused": "Gepauzeerd",
+    "play": "Afspelen",
+    "pause": "Pauzeren",
+    "next": "Volgend nummer",
+    "previous": "Vorig nummer"
+  },
+  "listen": {
+    "title": "Luisteren",
+    "empty": "Nog geen nummers beschikbaar."
+  },
+  "lyrics": {
+    "title": "Songtekst",
+    "none": "Nog geen songtekst beschikbaar voor dit nummer."
+  },
+  "auth": {
+    "loginTitle": "Welkom terug",
+    "loginSubtitle": "Meld je aan om verder te luisteren.",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "submitting": "Aanmelden…",
+    "noAccount": "Nog geen account?",
+    "register": "Maak er een",
+    "invalidCredentials": "Ongeldige e-mail of wachtwoord."
+  },
+  "donate": {
+    "title": "Steun een artiest",
+    "subtitle": "Stuur een fooi om je waardering te tonen.",
+    "signInPrompt": "Meld je aan om deze artiest te steunen.",
+    "signIn": "Aanmelden",
+    "notConfigured": "Betalingen zijn niet geconfigureerd in deze omgeving.",
+    "amountLabel": "Kies een bedrag",
+    "customAmount": "Of voer een eigen bedrag in (USD)",
+    "messageLabel": "Bericht (optioneel)",
+    "messagePlaceholder": "Laat een bericht achter voor de artiest…",
+    "error": "Betaling kon niet worden voltooid. Probeer het opnieuw.",
+    "preparing": "Voorbereiden…",
+    "continue": "Doorgaan · ${amount}",
+    "success": "Bedankt! Jouw steun betekent veel.",
+    "processing": "Verwerken…",
+    "pay": "${amount} doneren"
+  },
+  "settings": {
+    "title": "Instellingen",
+    "signInPrompt": "Meld je aan om je account te beheren.",
+    "signIn": "Aanmelden",
+    "profile": "Profiel",
+    "email": "E-mail",
+    "displayName": "Weergavenaam",
+    "language": "Taal",
+    "avatarUrl": "Avatar-URL",
+    "save": "Wijzigingen opslaan",
+    "saving": "Opslaan…",
+    "saved": "Opgeslagen",
+    "saveError": "Opslaan mislukt. Probeer het opnieuw.",
+    "security": "Beveiliging",
+    "dangerZone": "Gevarenzone",
+    "deleteWarning": "Het verwijderen van je account is permanent en kan niet ongedaan worden gemaakt.",
+    "deleteAccount": "Account verwijderen",
+    "deleteConfirm": "Weet je het zeker? Hiermee worden je account en gegevens permanent verwijderd.",
+    "deleting": "Verwijderen…",
+    "confirmDelete": "Ja, verwijder mijn account",
+    "cancel": "Annuleren",
+    "twoFA": {
+      "enabledStatus": "Tweefactorauthenticatie is ingeschakeld.",
+      "disabledStatus": "Tweefactorauthenticatie is uitgeschakeld.",
+      "enable": "2FA inschakelen",
+      "starting": "Starten…",
+      "scanInstructions": "Scan deze QR-code met je authenticator-app.",
+      "qrAlt": "QR-code voor tweefactorauthenticatie",
+      "manualEntry": "Of voer deze code handmatig in:",
+      "codeLabel": "6-cijferige code",
+      "confirm": "Bevestigen",
+      "enabling": "Inschakelen…",
+      "disable": "2FA uitschakelen",
+      "disabling": "Uitschakelen…",
+      "invalidCode": "Ongeldige code. Probeer het opnieuw."
+    }
+  },
+  "admin": {
+    "title": "Beheer",
+    "accessDenied": "Je hebt geen toestemming om deze pagina te bekijken.",
+    "totalUsers": "Gebruikers",
+    "newUsers": "Nieuw (30 d)",
+    "totalArtists": "Artiesten",
+    "totalSongs": "Nummers",
+    "totalDonations": "Donaties",
+    "users": "Gebruikers",
+    "colUser": "Gebruiker",
+    "colRole": "Rol",
+    "colStatus": "Status",
+    "colJoined": "Lid sinds",
+    "colActions": "Acties",
+    "banned": "Verbannen",
+    "active": "Actief",
+    "ban": "Verbannen",
+    "unban": "Ontbannen",
+    "prev": "Vorige",
+    "next": "Volgende",
+    "pageOf": "Pagina {page} van {total}"
+  },
+  "artists": {
+    "title": "Artiesten",
+    "subtitle": "Blader door de artiesten op mezik.",
+    "empty": "Nog geen artiesten.",
+    "verified": "Geverifieerde artiest",
+    "songCount": "{count, plural, =0 {Geen nummers} one {# nummer} other {# nummers}}",
+    "backToArtists": "Alle artiesten",
+    "donate": "Steunen",
+    "albums": "Albums",
+    "songs": "Nummers",
+    "emptySongs": "Deze artiest heeft nog geen nummers gepubliceerd."
+  },
+  "footer": {
+    "tagline": "Premium wereldwijde muziekstreaming, in de hoogste kwaliteit.",
+    "explore": "Ontdekken",
+    "language": "Taal",
+    "rights": "Alle rechten voorbehouden.",
+    "terms": "Voorwaarden",
+    "privacy": "Privacy",
+    "legalLinks": "Juridisch"
+  },
+  "legal": {
+    "lastUpdatedLabel": "Laatst bijgewerkt",
+    "draftNotice": "Deze pagina is een werkversie en wordt vóór de openbare lancering afgerond.",
+    "contactTitle": "Contact",
+    "contactBody": "Vragen over dit document? Mail naar legal@mezik.example.",
+    "terms": {
+      "title": "Servicevoorwaarden",
+      "introTitle": "Inleiding",
+      "introBody": "Door mezik te gebruiken ga je akkoord met deze voorwaarden, die je toegang tot de dienst regelen.",
+      "conductTitle": "Aanvaardbaar gebruik",
+      "conductBody": "Gebruik mezik rechtmatig en verstoor de dienst niet, misbruik deze niet en probeer geen ongeoorloofde toegang te krijgen."
+    },
+    "privacy": {
+      "title": "Privacybeleid",
+      "introTitle": "Inleiding",
+      "introBody": "Dit beleid legt uit welke gegevens we verzamelen en hoe we die gebruiken om mezik te laten werken.",
+      "dataTitle": "Gegevens die we verzamelen",
+      "dataBody": "We verzamelen alleen de gegevens die nodig zijn voor je account en het verbeteren van het afspelen, en verkopen ze nooit."
+    }
+  }
+}

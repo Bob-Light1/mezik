@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Dark luxury design tokens (CLAUDE.md §5.1). These CSS custom properties are
+ * the single source of colour truth; Tailwind utilities reference them via the
+ * `theme.extend.colors` mapping in tailwind.config.ts.
+ */
+:root {
+  --color-bg-primary: #0a0b0f;
+  --color-bg-secondary: #12141a;
+  --color-bg-elevated: #1c1f28;
+  --color-accent-gold: #c9a84c;
+  --color-accent-gold-dim: #a8873a;
+  --color-text-primary: #f0ede8;
+  --color-text-secondary: #9a9a9a;
+  --color-text-disabled: #4a4a4a;
+  --color-border: #2a2d38;
+  --color-error: #e05252;
+  --color-success: #4caf82;
+
+  /*
+   * Font stacks (CLAUDE.md §5.2). These fallback families keep the build
+   * hermetic (no network fetch). When the branded fonts are self-hosted via
+   * next/font, the variables are overridden on <html> and these stacks become
+   * the fallback chain.
+   */
+  --font-display: ui-serif, Georgia, Cambria, 'Times New Roman', serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}

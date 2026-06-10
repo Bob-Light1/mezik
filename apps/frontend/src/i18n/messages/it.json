@@ -1,0 +1,220 @@
+{
+  "common": {
+    "appName": "mezik",
+    "loading": "Caricamento…",
+    "error": "Qualcosa è andato storto.",
+    "empty": "Qui non c'è ancora nulla."
+  },
+  "charts": {
+    "new": {
+      "title": "Novità",
+      "subtitle": "Le ultime uscite, appena pubblicate."
+    },
+    "best": {
+      "title": "I migliori",
+      "subtitle": "I brani più amati di sempre."
+    },
+    "empty": "Ancora nessun brano da mostrare."
+  },
+  "themes": {
+    "title": "Temi",
+    "subtitle": "Esplora per atmosfera e momento.",
+    "empty": "Ancora nessun tema disponibile.",
+    "emptySongs": "Ancora nessun brano in questo tema.",
+    "backToThemes": "Tutti i temi"
+  },
+  "search": {
+    "title": "Cerca",
+    "placeholder": "Brani, artisti, album…",
+    "prompt": "Inizia a digitare per cercare nel catalogo.",
+    "songs": "Brani",
+    "artists": "Artisti",
+    "albums": "Album",
+    "themes": "Temi",
+    "noResults": "Nessun risultato trovato."
+  },
+  "playlists": {
+    "title": "Playlist",
+    "signInPrompt": "Accedi per creare e gestire le tue playlist.",
+    "signIn": "Accedi",
+    "namePlaceholder": "Nome della nuova playlist",
+    "create": "Crea",
+    "empty": "Non hai ancora playlist.",
+    "songCount": "{count, plural, =0 {Nessun brano} one {# brano} other {# brani}}",
+    "delete": "Elimina playlist",
+    "backToPlaylists": "Tutte le playlist",
+    "emptySongs": "Questa playlist è vuota."
+  },
+  "events": {
+    "title": "Eventi",
+    "subtitle": "Prossime sessioni di ascolto dal vivo.",
+    "empty": "Nessun evento in programma."
+  },
+  "home": {
+    "tagline": "La musica, nella sua massima fedeltà.",
+    "subtitle": "Un'esperienza di streaming premium pensata per gli ascoltatori più esigenti.",
+    "cta": "Inizia ad ascoltare"
+  },
+  "nav": {
+    "new": "Novità",
+    "best": "I migliori",
+    "themes": "Temi",
+    "search": "Cerca",
+    "playlists": "Playlist",
+    "events": "Eventi",
+    "login": "Accedi",
+    "logout": "Esci",
+    "artists": "Artisti",
+    "account": "Account",
+    "settings": "Impostazioni",
+    "admin": "Admin",
+    "menu": "Menu",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu"
+  },
+  "player": {
+    "nowPlaying": "In riproduzione",
+    "playing": "In riproduzione",
+    "paused": "In pausa",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "next": "Brano successivo",
+    "previous": "Brano precedente"
+  },
+  "listen": {
+    "title": "Ascolta",
+    "empty": "Ancora nessun brano disponibile."
+  },
+  "lyrics": {
+    "title": "Testo",
+    "none": "Nessun testo disponibile per questo brano."
+  },
+  "auth": {
+    "loginTitle": "Bentornato",
+    "loginSubtitle": "Accedi per continuare ad ascoltare.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Accedi",
+    "submitting": "Accesso in corso…",
+    "noAccount": "Non hai un account?",
+    "register": "Creane uno",
+    "invalidCredentials": "Email o password non validi."
+  },
+  "donate": {
+    "title": "Sostieni un artista",
+    "subtitle": "Invia una mancia per mostrare il tuo apprezzamento.",
+    "signInPrompt": "Accedi per sostenere questo artista.",
+    "signIn": "Accedi",
+    "notConfigured": "I pagamenti non sono configurati in questo ambiente.",
+    "amountLabel": "Scegli un importo",
+    "customAmount": "Oppure inserisci un importo personalizzato (USD)",
+    "messageLabel": "Messaggio (facoltativo)",
+    "messagePlaceholder": "Lascia un messaggio per l'artista…",
+    "error": "Impossibile completare il pagamento. Riprova.",
+    "preparing": "Preparazione…",
+    "continue": "Continua · {amount} $",
+    "success": "Grazie! Il tuo sostegno conta molto.",
+    "processing": "Elaborazione…",
+    "pay": "Dona {amount} $"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "signInPrompt": "Accedi per gestire il tuo account.",
+    "signIn": "Accedi",
+    "profile": "Profilo",
+    "email": "Email",
+    "displayName": "Nome visualizzato",
+    "language": "Lingua",
+    "avatarUrl": "URL dell'avatar",
+    "save": "Salva modifiche",
+    "saving": "Salvataggio…",
+    "saved": "Salvato",
+    "saveError": "Impossibile salvare. Riprova.",
+    "security": "Sicurezza",
+    "dangerZone": "Zona pericolosa",
+    "deleteWarning": "L'eliminazione del tuo account è permanente e non può essere annullata.",
+    "deleteAccount": "Elimina account",
+    "deleteConfirm": "Sei sicuro? Questo eliminerà definitivamente il tuo account e i tuoi dati.",
+    "deleting": "Eliminazione…",
+    "confirmDelete": "Sì, elimina il mio account",
+    "cancel": "Annulla",
+    "twoFA": {
+      "enabledStatus": "L'autenticazione a due fattori è attiva.",
+      "disabledStatus": "L'autenticazione a due fattori è disattivata.",
+      "enable": "Attiva 2FA",
+      "starting": "Avvio…",
+      "scanInstructions": "Scansiona questo codice QR con la tua app di autenticazione.",
+      "qrAlt": "Codice QR per autenticazione a due fattori",
+      "manualEntry": "Oppure inserisci questo codice manualmente:",
+      "codeLabel": "Codice a 6 cifre",
+      "confirm": "Conferma",
+      "enabling": "Attivazione…",
+      "disable": "Disattiva 2FA",
+      "disabling": "Disattivazione…",
+      "invalidCode": "Codice non valido. Riprova."
+    }
+  },
+  "admin": {
+    "title": "Amministrazione",
+    "accessDenied": "Non hai il permesso di visualizzare questa pagina.",
+    "totalUsers": "Utenti",
+    "newUsers": "Nuovi (30 g)",
+    "totalArtists": "Artisti",
+    "totalSongs": "Brani",
+    "totalDonations": "Donazioni",
+    "users": "Utenti",
+    "colUser": "Utente",
+    "colRole": "Ruolo",
+    "colStatus": "Stato",
+    "colJoined": "Iscritto",
+    "colActions": "Azioni",
+    "banned": "Bannato",
+    "active": "Attivo",
+    "ban": "Banna",
+    "unban": "Sbanna",
+    "prev": "Precedente",
+    "next": "Successivo",
+    "pageOf": "Pagina {page} di {total}"
+  },
+  "artists": {
+    "title": "Artisti",
+    "subtitle": "Esplora gli artisti su mezik.",
+    "empty": "Ancora nessun artista.",
+    "verified": "Artista verificato",
+    "songCount": "{count, plural, =0 {Nessun brano} one {# brano} other {# brani}}",
+    "backToArtists": "Tutti gli artisti",
+    "donate": "Sostieni",
+    "albums": "Album",
+    "songs": "Brani",
+    "emptySongs": "Questo artista non ha ancora pubblicato brani."
+  },
+  "footer": {
+    "tagline": "Streaming musicale premium globale, nella massima fedeltà.",
+    "explore": "Esplora",
+    "language": "Lingua",
+    "rights": "Tutti i diritti riservati.",
+    "terms": "Termini",
+    "privacy": "Privacy",
+    "legalLinks": "Note legali"
+  },
+  "legal": {
+    "lastUpdatedLabel": "Ultimo aggiornamento",
+    "draftNotice": "Questa pagina è una bozza di lavoro e sarà finalizzata prima del lancio pubblico.",
+    "contactTitle": "Contatti",
+    "contactBody": "Domande su questo documento? Scrivi a legal@mezik.example.",
+    "terms": {
+      "title": "Termini di servizio",
+      "introTitle": "Introduzione",
+      "introBody": "Usando mezik accetti questi termini, che regolano il tuo accesso al servizio.",
+      "conductTitle": "Uso accettabile",
+      "conductBody": "Usa mezik in modo lecito e non disturbare, abusare o tentare accessi non autorizzati al servizio."
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "introTitle": "Introduzione",
+      "introBody": "Questa informativa spiega quali dati raccogliamo e come li usiamo per gestire mezik.",
+      "dataTitle": "Dati che raccogliamo",
+      "dataBody": "Raccogliamo i dati minimi necessari per il tuo account e per migliorare la riproduzione, e non li vendiamo mai."
+    }
+  }
+}

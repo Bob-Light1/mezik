@@ -1,0 +1,220 @@
+{
+  "common": {
+    "appName": "mezik",
+    "loading": "Wird geladen…",
+    "error": "Etwas ist schiefgelaufen.",
+    "empty": "Hier ist noch nichts."
+  },
+  "charts": {
+    "new": {
+      "title": "Neu",
+      "subtitle": "Die neuesten Veröffentlichungen, frisch erschienen."
+    },
+    "best": {
+      "title": "Beste",
+      "subtitle": "Die beliebtesten Titel aller Zeiten."
+    },
+    "empty": "Noch keine Titel vorhanden."
+  },
+  "themes": {
+    "title": "Themen",
+    "subtitle": "Nach Stimmung und Moment entdecken.",
+    "empty": "Noch keine Themen verfügbar.",
+    "emptySongs": "Noch keine Songs in diesem Thema.",
+    "backToThemes": "Alle Themen"
+  },
+  "search": {
+    "title": "Suche",
+    "placeholder": "Songs, Künstler, Alben…",
+    "prompt": "Tippe, um den Katalog zu durchsuchen.",
+    "songs": "Songs",
+    "artists": "Künstler",
+    "albums": "Alben",
+    "themes": "Themen",
+    "noResults": "Keine Treffer gefunden."
+  },
+  "playlists": {
+    "title": "Playlists",
+    "signInPrompt": "Melde dich an, um deine Playlists zu erstellen und zu verwalten.",
+    "signIn": "Anmelden",
+    "namePlaceholder": "Name der neuen Playlist",
+    "create": "Erstellen",
+    "empty": "Du hast noch keine Playlists.",
+    "songCount": "{count, plural, =0 {Keine Songs} one {# Song} other {# Songs}}",
+    "delete": "Playlist löschen",
+    "backToPlaylists": "Alle Playlists",
+    "emptySongs": "Diese Playlist ist leer."
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Kommende Live-Hörsessions.",
+    "empty": "Keine bevorstehenden Events."
+  },
+  "home": {
+    "tagline": "Musik, in höchster Klangtreue.",
+    "subtitle": "Ein Premium-Streaming-Erlebnis für die anspruchsvollsten Hörer.",
+    "cta": "Jetzt hören"
+  },
+  "nav": {
+    "new": "Neu",
+    "best": "Beste",
+    "themes": "Themen",
+    "search": "Suche",
+    "playlists": "Playlists",
+    "events": "Events",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "artists": "Künstler",
+    "account": "Konto",
+    "settings": "Einstellungen",
+    "admin": "Admin",
+    "menu": "Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "player": {
+    "nowPlaying": "Aktuelle Wiedergabe",
+    "playing": "Wiedergabe",
+    "paused": "Pausiert",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "next": "Nächster Titel",
+    "previous": "Vorheriger Titel"
+  },
+  "listen": {
+    "title": "Hören",
+    "empty": "Noch keine Songs verfügbar."
+  },
+  "lyrics": {
+    "title": "Songtext",
+    "none": "Für diesen Titel ist noch kein Songtext verfügbar."
+  },
+  "auth": {
+    "loginTitle": "Willkommen zurück",
+    "loginSubtitle": "Melde dich an, um weiterzuhören.",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "submit": "Anmelden",
+    "submitting": "Anmeldung…",
+    "noAccount": "Noch kein Konto?",
+    "register": "Erstellen",
+    "invalidCredentials": "Ungültige E-Mail oder Passwort."
+  },
+  "donate": {
+    "title": "Einen Künstler unterstützen",
+    "subtitle": "Sende ein Trinkgeld als Zeichen deiner Wertschätzung.",
+    "signInPrompt": "Melde dich an, um diesen Künstler zu unterstützen.",
+    "signIn": "Anmelden",
+    "notConfigured": "Zahlungen sind in dieser Umgebung nicht konfiguriert.",
+    "amountLabel": "Betrag wählen",
+    "customAmount": "Oder einen eigenen Betrag eingeben (USD)",
+    "messageLabel": "Nachricht (optional)",
+    "messagePlaceholder": "Hinterlasse dem Künstler eine Nachricht…",
+    "error": "Die Zahlung konnte nicht abgeschlossen werden. Bitte versuche es erneut.",
+    "preparing": "Wird vorbereitet…",
+    "continue": "Weiter · {amount} $",
+    "success": "Danke! Deine Unterstützung bedeutet viel.",
+    "processing": "Wird verarbeitet…",
+    "pay": "{amount} $ spenden"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "signInPrompt": "Melde dich an, um dein Konto zu verwalten.",
+    "signIn": "Anmelden",
+    "profile": "Profil",
+    "email": "E-Mail",
+    "displayName": "Anzeigename",
+    "language": "Sprache",
+    "avatarUrl": "Avatar-URL",
+    "save": "Änderungen speichern",
+    "saving": "Wird gespeichert…",
+    "saved": "Gespeichert",
+    "saveError": "Speichern fehlgeschlagen. Bitte versuche es erneut.",
+    "security": "Sicherheit",
+    "dangerZone": "Gefahrenzone",
+    "deleteWarning": "Das Löschen deines Kontos ist endgültig und kann nicht rückgängig gemacht werden.",
+    "deleteAccount": "Konto löschen",
+    "deleteConfirm": "Bist du sicher? Dadurch werden dein Konto und deine Daten dauerhaft gelöscht.",
+    "deleting": "Wird gelöscht…",
+    "confirmDelete": "Ja, mein Konto löschen",
+    "cancel": "Abbrechen",
+    "twoFA": {
+      "enabledStatus": "Die Zwei-Faktor-Authentifizierung ist aktiviert.",
+      "disabledStatus": "Die Zwei-Faktor-Authentifizierung ist deaktiviert.",
+      "enable": "2FA aktivieren",
+      "starting": "Wird gestartet…",
+      "scanInstructions": "Scanne diesen QR-Code mit deiner Authenticator-App.",
+      "qrAlt": "QR-Code für die Zwei-Faktor-Authentifizierung",
+      "manualEntry": "Oder gib diesen Code manuell ein:",
+      "codeLabel": "6-stelliger Code",
+      "confirm": "Bestätigen",
+      "enabling": "Wird aktiviert…",
+      "disable": "2FA deaktivieren",
+      "disabling": "Wird deaktiviert…",
+      "invalidCode": "Ungültiger Code. Bitte versuche es erneut."
+    }
+  },
+  "admin": {
+    "title": "Administration",
+    "accessDenied": "Du hast keine Berechtigung, diese Seite anzuzeigen.",
+    "totalUsers": "Nutzer",
+    "newUsers": "Neu (30 T)",
+    "totalArtists": "Künstler",
+    "totalSongs": "Songs",
+    "totalDonations": "Spenden",
+    "users": "Nutzer",
+    "colUser": "Nutzer",
+    "colRole": "Rolle",
+    "colStatus": "Status",
+    "colJoined": "Beigetreten",
+    "colActions": "Aktionen",
+    "banned": "Gesperrt",
+    "active": "Aktiv",
+    "ban": "Sperren",
+    "unban": "Entsperren",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "pageOf": "Seite {page} von {total}"
+  },
+  "artists": {
+    "title": "Künstler",
+    "subtitle": "Entdecke die Künstler auf mezik.",
+    "empty": "Noch keine Künstler.",
+    "verified": "Verifizierter Künstler",
+    "songCount": "{count, plural, =0 {Keine Titel} one {# Titel} other {# Titel}}",
+    "backToArtists": "Alle Künstler",
+    "donate": "Unterstützen",
+    "albums": "Alben",
+    "songs": "Titel",
+    "emptySongs": "Dieser Künstler hat noch keine Titel veröffentlicht."
+  },
+  "footer": {
+    "tagline": "Premium-Musikstreaming weltweit, in höchster Klangtreue.",
+    "explore": "Entdecken",
+    "language": "Sprache",
+    "rights": "Alle Rechte vorbehalten.",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutz",
+    "legalLinks": "Rechtliches"
+  },
+  "legal": {
+    "lastUpdatedLabel": "Zuletzt aktualisiert",
+    "draftNotice": "Diese Seite ist ein Entwurf und wird vor dem öffentlichen Start fertiggestellt.",
+    "contactTitle": "Kontakt",
+    "contactBody": "Fragen zu diesem Dokument? Schreiben Sie an legal@mezik.example.",
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "introTitle": "Einleitung",
+      "introBody": "Mit der Nutzung von mezik stimmen Sie diesen Bedingungen zu, die Ihren Zugang zum Dienst regeln.",
+      "conductTitle": "Zulässige Nutzung",
+      "conductBody": "Nutzen Sie mezik rechtmäßig und stören, missbrauchen oder versuchen Sie keinen unbefugten Zugriff auf den Dienst."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "introTitle": "Einleitung",
+      "introBody": "Diese Erklärung beschreibt, welche Daten wir erheben und wie wir sie für den Betrieb von mezik verwenden.",
+      "dataTitle": "Daten, die wir erheben",
+      "dataBody": "Wir erheben nur die für Ihr Konto und die Wiedergabe nötigen Daten und verkaufen sie niemals."
+    }
+  }
+}

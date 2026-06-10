@@ -1,0 +1,220 @@
+{
+  "common": {
+    "appName": "mezik",
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "empty": "Nothing here yet."
+  },
+  "charts": {
+    "new": {
+      "title": "New",
+      "subtitle": "The latest releases, fresh off the press."
+    },
+    "best": {
+      "title": "Best",
+      "subtitle": "The most-loved tracks of all time."
+    },
+    "empty": "No tracks to show yet."
+  },
+  "themes": {
+    "title": "Themes",
+    "subtitle": "Browse by mood and moment.",
+    "empty": "No themes available yet.",
+    "emptySongs": "No songs in this theme yet.",
+    "backToThemes": "All themes"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Songs, artists, albums…",
+    "prompt": "Start typing to search the catalogue.",
+    "songs": "Songs",
+    "artists": "Artists",
+    "albums": "Albums",
+    "themes": "Themes",
+    "noResults": "No matches found."
+  },
+  "playlists": {
+    "title": "Playlists",
+    "signInPrompt": "Sign in to create and manage your playlists.",
+    "signIn": "Sign in",
+    "namePlaceholder": "New playlist name",
+    "create": "Create",
+    "empty": "You have no playlists yet.",
+    "songCount": "{count, plural, =0 {No songs} one {# song} other {# songs}}",
+    "delete": "Delete playlist",
+    "backToPlaylists": "All playlists",
+    "emptySongs": "This playlist is empty."
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Upcoming live listening sessions.",
+    "empty": "No upcoming events."
+  },
+  "home": {
+    "tagline": "Music, in its highest fidelity.",
+    "subtitle": "A premium streaming experience crafted for the most discerning listeners.",
+    "cta": "Start listening"
+  },
+  "nav": {
+    "new": "New",
+    "best": "Best",
+    "themes": "Themes",
+    "search": "Search",
+    "playlists": "Playlists",
+    "events": "Events",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "artists": "Artists",
+    "account": "Account",
+    "settings": "Settings",
+    "admin": "Admin",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "player": {
+    "nowPlaying": "Now playing",
+    "playing": "Playing",
+    "paused": "Paused",
+    "play": "Play",
+    "pause": "Pause",
+    "next": "Next track",
+    "previous": "Previous track"
+  },
+  "listen": {
+    "title": "Listen",
+    "empty": "No songs available yet."
+  },
+  "lyrics": {
+    "title": "Lyrics",
+    "none": "No lyrics available for this track yet."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to continue listening.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "noAccount": "No account yet?",
+    "register": "Create one",
+    "invalidCredentials": "Invalid email or password."
+  },
+  "donate": {
+    "title": "Support an artist",
+    "subtitle": "Send a tip to show your appreciation.",
+    "signInPrompt": "Sign in to support this artist.",
+    "signIn": "Sign in",
+    "notConfigured": "Payments are not configured in this environment.",
+    "amountLabel": "Choose an amount",
+    "customAmount": "Or enter a custom amount (USD)",
+    "messageLabel": "Message (optional)",
+    "messagePlaceholder": "Leave a note for the artist…",
+    "error": "Payment could not be completed. Please try again.",
+    "preparing": "Preparing…",
+    "continue": "Continue · ${amount}",
+    "success": "Thank you! Your support means a lot.",
+    "processing": "Processing…",
+    "pay": "Donate ${amount}"
+  },
+  "settings": {
+    "title": "Settings",
+    "signInPrompt": "Sign in to manage your account.",
+    "signIn": "Sign in",
+    "profile": "Profile",
+    "email": "Email",
+    "displayName": "Display name",
+    "language": "Language",
+    "avatarUrl": "Avatar URL",
+    "save": "Save changes",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "saveError": "Could not save. Please try again.",
+    "security": "Security",
+    "dangerZone": "Danger zone",
+    "deleteWarning": "Deleting your account is permanent and cannot be undone.",
+    "deleteAccount": "Delete account",
+    "deleteConfirm": "Are you sure? This will permanently delete your account and data.",
+    "deleting": "Deleting…",
+    "confirmDelete": "Yes, delete my account",
+    "cancel": "Cancel",
+    "twoFA": {
+      "enabledStatus": "Two-factor authentication is enabled.",
+      "disabledStatus": "Two-factor authentication is disabled.",
+      "enable": "Enable 2FA",
+      "starting": "Starting…",
+      "scanInstructions": "Scan this QR code with your authenticator app.",
+      "qrAlt": "Two-factor authentication QR code",
+      "manualEntry": "Or enter this code manually:",
+      "codeLabel": "6-digit code",
+      "confirm": "Confirm",
+      "enabling": "Enabling…",
+      "disable": "Disable 2FA",
+      "disabling": "Disabling…",
+      "invalidCode": "Invalid code. Please try again."
+    }
+  },
+  "admin": {
+    "title": "Admin",
+    "accessDenied": "You do not have permission to view this page.",
+    "totalUsers": "Users",
+    "newUsers": "New (30d)",
+    "totalArtists": "Artists",
+    "totalSongs": "Songs",
+    "totalDonations": "Donations",
+    "users": "Users",
+    "colUser": "User",
+    "colRole": "Role",
+    "colStatus": "Status",
+    "colJoined": "Joined",
+    "colActions": "Actions",
+    "banned": "Banned",
+    "active": "Active",
+    "ban": "Ban",
+    "unban": "Unban",
+    "prev": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {total}"
+  },
+  "artists": {
+    "title": "Artists",
+    "subtitle": "Browse the artists on mezik.",
+    "empty": "No artists yet.",
+    "verified": "Verified artist",
+    "songCount": "{count, plural, =0 {No songs} one {# song} other {# songs}}",
+    "backToArtists": "All artists",
+    "donate": "Support",
+    "albums": "Albums",
+    "songs": "Songs",
+    "emptySongs": "This artist hasn't published any songs yet."
+  },
+  "footer": {
+    "tagline": "Premium global music streaming, in its highest fidelity.",
+    "explore": "Explore",
+    "language": "Language",
+    "rights": "All rights reserved.",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "legalLinks": "Legal"
+  },
+  "legal": {
+    "lastUpdatedLabel": "Last updated",
+    "draftNotice": "This page is a working draft and will be finalised before public launch.",
+    "contactTitle": "Contact",
+    "contactBody": "Questions about this document? Write to legal@mezik.example.",
+    "terms": {
+      "title": "Terms of Service",
+      "introTitle": "Introduction",
+      "introBody": "By using mezik you agree to these terms, which govern your access to the service.",
+      "conductTitle": "Acceptable use",
+      "conductBody": "Use mezik lawfully and do not disrupt, abuse, or attempt to gain unauthorised access to the service."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "introTitle": "Introduction",
+      "introBody": "This policy explains what data we collect and how we use it to operate mezik.",
+      "dataTitle": "Data we collect",
+      "dataBody": "We collect the minimum data needed to run your account and improve playback, and never sell it."
+    }
+  }
+}

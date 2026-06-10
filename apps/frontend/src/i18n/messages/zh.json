@@ -1,0 +1,220 @@
+{
+  "common": {
+    "appName": "mezik",
+    "loading": "加载中…",
+    "error": "出了点问题。",
+    "empty": "这里还什么都没有。"
+  },
+  "charts": {
+    "new": {
+      "title": "最新",
+      "subtitle": "最新发行，新鲜出炉。"
+    },
+    "best": {
+      "title": "最佳",
+      "subtitle": "有史以来最受喜爱的曲目。"
+    },
+    "empty": "暂无可显示的曲目。"
+  },
+  "themes": {
+    "title": "主题",
+    "subtitle": "按心情和场景浏览。",
+    "empty": "暂无可用主题。",
+    "emptySongs": "此主题暂无歌曲。",
+    "backToThemes": "所有主题"
+  },
+  "search": {
+    "title": "搜索",
+    "placeholder": "歌曲、艺人、专辑…",
+    "prompt": "开始输入以搜索曲库。",
+    "songs": "歌曲",
+    "artists": "艺人",
+    "albums": "专辑",
+    "themes": "主题",
+    "noResults": "未找到匹配结果。"
+  },
+  "playlists": {
+    "title": "播放列表",
+    "signInPrompt": "登录以创建和管理你的播放列表。",
+    "signIn": "登录",
+    "namePlaceholder": "新播放列表名称",
+    "create": "创建",
+    "empty": "你还没有播放列表。",
+    "songCount": "{count, plural, =0 {没有歌曲} other {# 首歌曲}}",
+    "delete": "删除播放列表",
+    "backToPlaylists": "所有播放列表",
+    "emptySongs": "此播放列表为空。"
+  },
+  "events": {
+    "title": "活动",
+    "subtitle": "即将到来的现场聆听会。",
+    "empty": "暂无即将到来的活动。"
+  },
+  "home": {
+    "tagline": "音乐，以最高保真呈现。",
+    "subtitle": "为最挑剔的听众打造的高端流媒体体验。",
+    "cta": "开始聆听"
+  },
+  "nav": {
+    "new": "最新",
+    "best": "最佳",
+    "themes": "主题",
+    "search": "搜索",
+    "playlists": "播放列表",
+    "events": "活动",
+    "login": "登录",
+    "logout": "退出登录",
+    "artists": "艺人",
+    "account": "账户",
+    "settings": "设置",
+    "admin": "管理",
+    "menu": "菜单",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单"
+  },
+  "player": {
+    "nowPlaying": "正在播放",
+    "playing": "播放中",
+    "paused": "已暂停",
+    "play": "播放",
+    "pause": "暂停",
+    "next": "下一首",
+    "previous": "上一首"
+  },
+  "listen": {
+    "title": "聆听",
+    "empty": "暂无可用歌曲。"
+  },
+  "lyrics": {
+    "title": "歌词",
+    "none": "此曲目暂无歌词。"
+  },
+  "auth": {
+    "loginTitle": "欢迎回来",
+    "loginSubtitle": "登录以继续聆听。",
+    "email": "邮箱",
+    "password": "密码",
+    "submit": "登录",
+    "submitting": "正在登录…",
+    "noAccount": "还没有账号？",
+    "register": "立即创建",
+    "invalidCredentials": "邮箱或密码无效。"
+  },
+  "donate": {
+    "title": "支持艺人",
+    "subtitle": "送上打赏，表达你的欣赏。",
+    "signInPrompt": "登录以支持这位艺人。",
+    "signIn": "登录",
+    "notConfigured": "此环境未配置支付功能。",
+    "amountLabel": "选择金额",
+    "customAmount": "或输入自定义金额（美元）",
+    "messageLabel": "留言（可选）",
+    "messagePlaceholder": "给艺人留言…",
+    "error": "支付未能完成，请重试。",
+    "preparing": "准备中…",
+    "continue": "继续 · ${amount}",
+    "success": "谢谢！你的支持意义重大。",
+    "processing": "处理中…",
+    "pay": "打赏 ${amount}"
+  },
+  "settings": {
+    "title": "设置",
+    "signInPrompt": "登录以管理你的账户。",
+    "signIn": "登录",
+    "profile": "个人资料",
+    "email": "邮箱",
+    "displayName": "显示名称",
+    "language": "语言",
+    "avatarUrl": "头像链接",
+    "save": "保存更改",
+    "saving": "保存中…",
+    "saved": "已保存",
+    "saveError": "保存失败，请重试。",
+    "security": "安全",
+    "dangerZone": "危险区域",
+    "deleteWarning": "删除账户是永久性的，无法撤销。",
+    "deleteAccount": "删除账户",
+    "deleteConfirm": "确定吗？这将永久删除你的账户和数据。",
+    "deleting": "删除中…",
+    "confirmDelete": "是的，删除我的账户",
+    "cancel": "取消",
+    "twoFA": {
+      "enabledStatus": "双重身份验证已启用。",
+      "disabledStatus": "双重身份验证已禁用。",
+      "enable": "启用双重验证",
+      "starting": "启动中…",
+      "scanInstructions": "使用你的身份验证器应用扫描此二维码。",
+      "qrAlt": "双重身份验证二维码",
+      "manualEntry": "或手动输入此代码：",
+      "codeLabel": "6 位验证码",
+      "confirm": "确认",
+      "enabling": "启用中…",
+      "disable": "禁用双重验证",
+      "disabling": "禁用中…",
+      "invalidCode": "验证码无效，请重试。"
+    }
+  },
+  "admin": {
+    "title": "管理后台",
+    "accessDenied": "你没有权限查看此页面。",
+    "totalUsers": "用户",
+    "newUsers": "新增（30 天）",
+    "totalArtists": "艺人",
+    "totalSongs": "歌曲",
+    "totalDonations": "打赏",
+    "users": "用户",
+    "colUser": "用户",
+    "colRole": "角色",
+    "colStatus": "状态",
+    "colJoined": "注册时间",
+    "colActions": "操作",
+    "banned": "已封禁",
+    "active": "正常",
+    "ban": "封禁",
+    "unban": "解封",
+    "prev": "上一页",
+    "next": "下一页",
+    "pageOf": "第 {page} 页，共 {total} 页"
+  },
+  "artists": {
+    "title": "艺人",
+    "subtitle": "浏览 mezik 上的艺人。",
+    "empty": "暂无艺人。",
+    "verified": "认证艺人",
+    "songCount": "{count, plural, =0 {暂无歌曲} other {# 首歌曲}}",
+    "backToArtists": "所有艺人",
+    "donate": "支持",
+    "albums": "专辑",
+    "songs": "歌曲",
+    "emptySongs": "该艺人尚未发布任何歌曲。"
+  },
+  "footer": {
+    "tagline": "全球高端音乐流媒体，呈现极致音质。",
+    "explore": "探索",
+    "language": "语言",
+    "rights": "版权所有。",
+    "terms": "条款",
+    "privacy": "隐私",
+    "legalLinks": "法律"
+  },
+  "legal": {
+    "lastUpdatedLabel": "最后更新",
+    "draftNotice": "本页面为工作草稿，将在公开发布前定稿。",
+    "contactTitle": "联系我们",
+    "contactBody": "对本文档有疑问？请发送邮件至 legal@mezik.example。",
+    "terms": {
+      "title": "服务条款",
+      "introTitle": "简介",
+      "introBody": "使用 mezik 即表示您同意这些条款，它们约束您对本服务的访问。",
+      "conductTitle": "可接受的使用",
+      "conductBody": "请合法使用 mezik，不得干扰、滥用或试图未经授权访问本服务。"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "introTitle": "简介",
+      "introBody": "本政策说明我们收集哪些数据，以及如何使用这些数据来运营 mezik。",
+      "dataTitle": "我们收集的数据",
+      "dataBody": "我们仅收集运行您的账户和改善播放所需的最少数据，且绝不出售。"
+    }
+  }
+}

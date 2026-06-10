@@ -1,0 +1,220 @@
+{
+  "common": {
+    "appName": "mezik",
+    "loading": "読み込み中…",
+    "error": "問題が発生しました。",
+    "empty": "まだ何もありません。"
+  },
+  "charts": {
+    "new": {
+      "title": "新着",
+      "subtitle": "最新リリースをいち早く。"
+    },
+    "best": {
+      "title": "ベスト",
+      "subtitle": "史上最も愛された楽曲。"
+    },
+    "empty": "表示できる楽曲がまだありません。"
+  },
+  "themes": {
+    "title": "テーマ",
+    "subtitle": "気分やシーンで探す。",
+    "empty": "利用できるテーマがまだありません。",
+    "emptySongs": "このテーマにはまだ楽曲がありません。",
+    "backToThemes": "すべてのテーマ"
+  },
+  "search": {
+    "title": "検索",
+    "placeholder": "曲、アーティスト、アルバム…",
+    "prompt": "入力してカタログを検索。",
+    "songs": "曲",
+    "artists": "アーティスト",
+    "albums": "アルバム",
+    "themes": "テーマ",
+    "noResults": "一致する結果が見つかりません。"
+  },
+  "playlists": {
+    "title": "プレイリスト",
+    "signInPrompt": "ログインしてプレイリストを作成・管理しましょう。",
+    "signIn": "ログイン",
+    "namePlaceholder": "新しいプレイリスト名",
+    "create": "作成",
+    "empty": "プレイリストはまだありません。",
+    "songCount": "{count, plural, =0 {曲なし} other {# 曲}}",
+    "delete": "プレイリストを削除",
+    "backToPlaylists": "すべてのプレイリスト",
+    "emptySongs": "このプレイリストは空です。"
+  },
+  "events": {
+    "title": "イベント",
+    "subtitle": "今後のライブリスニングセッション。",
+    "empty": "今後のイベントはありません。"
+  },
+  "home": {
+    "tagline": "音楽を、最高の音質で。",
+    "subtitle": "最も洗練されたリスナーのために作られたプレミアムストリーミング体験。",
+    "cta": "聴きはじめる"
+  },
+  "nav": {
+    "new": "新着",
+    "best": "ベスト",
+    "themes": "テーマ",
+    "search": "検索",
+    "playlists": "プレイリスト",
+    "events": "イベント",
+    "login": "ログイン",
+    "logout": "ログアウト",
+    "artists": "アーティスト",
+    "account": "アカウント",
+    "settings": "設定",
+    "admin": "管理",
+    "menu": "メニュー",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる"
+  },
+  "player": {
+    "nowPlaying": "再生中",
+    "playing": "再生中",
+    "paused": "一時停止中",
+    "play": "再生",
+    "pause": "一時停止",
+    "next": "次の曲",
+    "previous": "前の曲"
+  },
+  "listen": {
+    "title": "聴く",
+    "empty": "利用できる曲がまだありません。"
+  },
+  "lyrics": {
+    "title": "歌詞",
+    "none": "この曲の歌詞はまだありません。"
+  },
+  "auth": {
+    "loginTitle": "おかえりなさい",
+    "loginSubtitle": "ログインして視聴を続けましょう。",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "submit": "ログイン",
+    "submitting": "ログイン中…",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "register": "作成する",
+    "invalidCredentials": "メールアドレスまたはパスワードが正しくありません。"
+  },
+  "donate": {
+    "title": "アーティストを支援",
+    "subtitle": "感謝を込めてチップを送りましょう。",
+    "signInPrompt": "このアーティストを支援するにはログインしてください。",
+    "signIn": "ログイン",
+    "notConfigured": "この環境では決済が設定されていません。",
+    "amountLabel": "金額を選択",
+    "customAmount": "または金額を入力（USD）",
+    "messageLabel": "メッセージ（任意）",
+    "messagePlaceholder": "アーティストへのメッセージ…",
+    "error": "決済を完了できませんでした。もう一度お試しください。",
+    "preparing": "準備中…",
+    "continue": "続ける · ${amount}",
+    "success": "ありがとうございます！あなたの支援が力になります。",
+    "processing": "処理中…",
+    "pay": "${amount} を寄付"
+  },
+  "settings": {
+    "title": "設定",
+    "signInPrompt": "アカウントを管理するにはログインしてください。",
+    "signIn": "ログイン",
+    "profile": "プロフィール",
+    "email": "メールアドレス",
+    "displayName": "表示名",
+    "language": "言語",
+    "avatarUrl": "アバターURL",
+    "save": "変更を保存",
+    "saving": "保存中…",
+    "saved": "保存しました",
+    "saveError": "保存できませんでした。もう一度お試しください。",
+    "security": "セキュリティ",
+    "dangerZone": "危険な操作",
+    "deleteWarning": "アカウントの削除は完全で、元に戻すことはできません。",
+    "deleteAccount": "アカウントを削除",
+    "deleteConfirm": "本当によろしいですか？アカウントとデータが完全に削除されます。",
+    "deleting": "削除中…",
+    "confirmDelete": "はい、アカウントを削除します",
+    "cancel": "キャンセル",
+    "twoFA": {
+      "enabledStatus": "二段階認証は有効です。",
+      "disabledStatus": "二段階認証は無効です。",
+      "enable": "2FAを有効化",
+      "starting": "開始中…",
+      "scanInstructions": "認証アプリでこのQRコードをスキャンしてください。",
+      "qrAlt": "二段階認証のQRコード",
+      "manualEntry": "または、このコードを手動で入力：",
+      "codeLabel": "6桁のコード",
+      "confirm": "確認",
+      "enabling": "有効化中…",
+      "disable": "2FAを無効化",
+      "disabling": "無効化中…",
+      "invalidCode": "コードが正しくありません。もう一度お試しください。"
+    }
+  },
+  "admin": {
+    "title": "管理",
+    "accessDenied": "このページを表示する権限がありません。",
+    "totalUsers": "ユーザー",
+    "newUsers": "新規（30日）",
+    "totalArtists": "アーティスト",
+    "totalSongs": "楽曲",
+    "totalDonations": "寄付",
+    "users": "ユーザー",
+    "colUser": "ユーザー",
+    "colRole": "役割",
+    "colStatus": "ステータス",
+    "colJoined": "登録日",
+    "colActions": "操作",
+    "banned": "BAN",
+    "active": "有効",
+    "ban": "BAN",
+    "unban": "BAN解除",
+    "prev": "前へ",
+    "next": "次へ",
+    "pageOf": "{page} / {total} ページ"
+  },
+  "artists": {
+    "title": "アーティスト",
+    "subtitle": "mezik のアーティストを探す。",
+    "empty": "まだアーティストがいません。",
+    "verified": "認証済みアーティスト",
+    "songCount": "{count, plural, =0 {曲なし} other {# 曲}}",
+    "backToArtists": "すべてのアーティスト",
+    "donate": "支援",
+    "albums": "アルバム",
+    "songs": "楽曲",
+    "emptySongs": "このアーティストはまだ楽曲を公開していません。"
+  },
+  "footer": {
+    "tagline": "最高音質で届ける、世界のプレミアム音楽ストリーミング。",
+    "explore": "見つける",
+    "language": "言語",
+    "rights": "無断転載を禁じます。",
+    "terms": "利用規約",
+    "privacy": "プライバシー",
+    "legalLinks": "法的情報"
+  },
+  "legal": {
+    "lastUpdatedLabel": "最終更新",
+    "draftNotice": "このページは作成中の草案であり、一般公開前に確定されます。",
+    "contactTitle": "お問い合わせ",
+    "contactBody": "この文書についてのご質問は legal@mezik.example までご連絡ください。",
+    "terms": {
+      "title": "利用規約",
+      "introTitle": "はじめに",
+      "introBody": "mezik を利用することで、本サービスへのアクセスを規定するこれらの規約に同意したものとみなされます。",
+      "conductTitle": "許容される利用",
+      "conductBody": "mezik を適法に利用し、サービスの妨害・濫用・不正アクセスを行わないでください。"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "introTitle": "はじめに",
+      "introBody": "本ポリシーは、当社が収集するデータと、それを mezik の運営にどう利用するかを説明します。",
+      "dataTitle": "収集するデータ",
+      "dataBody": "アカウントの運用と再生の改善に必要な最小限のデータのみを収集し、決して販売しません。"
+    }
+  }
+}
